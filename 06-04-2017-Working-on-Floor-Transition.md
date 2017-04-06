@@ -1,0 +1,3 @@
+The combat overhaul patch not only added in basic combat floating text but also implemented active items with potions, picks and curses. Potions will heal for 25% of HP, picks will break non-bedrock walls and curses will instantly end a round. These active items will probably be adjusted to only be activatible outside of combat. 
+
+The next step is for players to spawn into a new floor whenever they enter a stair case.
